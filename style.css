@@ -524,37 +524,8 @@ footer p {
 .info > i.wa {
   background: #25d366;
 }
-.social-float {
-  position: fixed;
-  left: 20px;
-  bottom: 20px;
-  display: flex;
-  flex-direction: column-reverse;
-  gap: 10px;
-  z-index: 99;
-}
-.social-float a {
-  width: 54px;
-  height: 54px;
-  border-radius: 50%;
-  color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.7rem;
-  text-decoration: none;
-  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.25);
-  transition: 0.3s;
-}
-.social-float a:hover {
-  color: #fff;
-  transform: translateY(-4px) scale(1.05);
-}
-#waBtn {
-  background: #25d366;
-}
-#igBtn {
-  background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+.info > i.ig {
+  background: linear-gradient(135deg, #833ab4 0%, #fd1d1d 55%, #fcb045 100%);
 }
 #topBtn {
   position: fixed;
