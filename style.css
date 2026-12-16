@@ -524,6 +524,26 @@ footer p {
 .info > i.wa {
   background: #25d366;
 }
+#topBtn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: var(--brown);
+  color: #fff;
+  font-size: 1.2rem;
+  display: none;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+  z-index: 99;
+}
+#topBtn:hover {
+  background: var(--brown-dark);
+  transform: translateY(-4px);
+}
 
 body.dark-theme {
   --brown: #a56f47;

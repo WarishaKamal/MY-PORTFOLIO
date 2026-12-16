@@ -52,6 +52,7 @@ $(function () {
     .on("scroll", function () {
       var y = $(this).scrollTop();
       $("#nav").toggleClass("scrolled", y > 40);
+      $("#topBtn").toggle(y > 400);
       $("section, header").each(function () {
         if (y + 120 >= $(this).offset().top) {
           $(".nav-link")
@@ -62,6 +63,10 @@ $(function () {
       });
     })
     .trigger("scroll");
+
+  $("#topBtn").on("click", function () {
+    $("html, body").animate({ scrollTop: 0 }, 600);
+  });
 
   $(".nav-link").on("click", function () {
     $("#menu").collapse("hide");
