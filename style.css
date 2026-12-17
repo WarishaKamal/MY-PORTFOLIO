@@ -176,6 +176,9 @@ h5 {
     margin-left: auto;
     margin-right: auto;
   }
+  .hero-actions {
+    justify-content: center;
+  }
 }
 .btn-brown {
   background: var(--brown);
@@ -205,6 +208,16 @@ h5 {
   background: var(--brown);
   color: #fff;
   transform: translateY(-3px);
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.hero-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
 }
 .avatar {
   width: min(300px, 70vw);
@@ -368,6 +381,9 @@ h5 {
 }
 
 /* Projects */
+#projects .row {
+  justify-content: center;
+}
 .project {
   background: var(--white);
   border-radius: 16px;
@@ -527,6 +543,9 @@ footer p {
 .info > i.ig {
   background: linear-gradient(135deg, #833ab4 0%, #fd1d1d 55%, #fcb045 100%);
 }
+.info > i.linkedin {
+  background: #0a66c2;
+}
 #topBtn {
   position: fixed;
   right: 20px;
@@ -616,4 +635,37 @@ body.dark-theme .info a {
 body.dark-theme footer {
   background: #0f0d0c;
   color: #c9bdb4;
+}
+
+@media (max-width: 575px) {
+  .hero {
+    min-height: auto;
+    padding: 7rem 0 4rem;
+  }
+  .hero-actions {
+    justify-content: center;
+  }
+  .hero-actions .btn {
+    padding: 0.65rem 1rem;
+    font-size: 0.9rem;
+  }
+  .section {
+    padding: 4rem 0;
+  }
+  .title {
+    margin-bottom: 2rem;
+  }
+  .timeline {
+    padding-left: 1.5rem;
+  }
+  .t-dot {
+    left: calc(-1.5rem - 10px);
+  }
+  .cform {
+    padding: 1.25rem;
+  }
+  .info {
+    gap: 0.75rem;
+    padding: 0.9rem 1rem;
+  }
 }
